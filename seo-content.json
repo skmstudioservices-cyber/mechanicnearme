@@ -1,0 +1,69 @@
+{
+  "origin": "https://mechanicnearme.pages.dev",
+  "siteName": "Mechanics Near Me",
+  "slug": "vehicle-mechanic-service-checklist",
+  "categoryLabel": "vehicle mechanic",
+  "kicker": "Vehicle maintenance and repair",
+  "title": "Choosing a Mechanic Near You: Diagnosis, Estimate, Parts and Repair Checks",
+  "description": "Prepare for a vehicle service with a checklist for diagnosis, labour estimates, replacement parts, safety checks and repair records.",
+  "intro": "A mechanic search is useful when you can describe the symptoms and understand the work being proposed. Compare the diagnostic process, written estimate, parts policy and warranty rather than choosing only by distance or a low advertised price.",
+  "guideCardTitle": "Mechanic guide: diagnostics, parts and service records",
+  "guideCardDescription": "Prepare for a garage visit and check the repair scope before approving work.",
+  "sections": [
+    {
+      "heading": "Describe the problem and request a diagnosis",
+      "body": "Note when the fault occurs, warning lights, sounds, smells, leaks and recent service history. A symptom does not always identify the failed part, so ask the mechanic to explain the diagnostic steps and findings before replacing components. For braking, steering, tyre or fuel-system concerns, do not continue driving if the vehicle may be unsafe.",
+      "points": [
+        "Share the warning light or symptom and when it began.",
+        "Ask for a diagnostic check before authorising expensive parts.",
+        "Request a written estimate that separates labour and parts.",
+        "Ask the mechanic to contact you before adding unapproved work."
+      ]
+    },
+    {
+      "heading": "Understand parts, labour and warranty",
+      "body": "Ask whether replacement parts are genuine, original-equipment equivalent, aftermarket or refurbished. These categories can differ in price, source and warranty. Confirm what happens to removed parts, whether the work affects an existing vehicle warranty and what documentation is provided after the repair.",
+      "points": [
+        "Record the part brand and part number where relevant.",
+        "Confirm whether labour, consumables and taxes are included.",
+        "Ask for warranty duration and exclusions in writing.",
+        "Keep the invoice and service notes with the vehicle records."
+      ]
+    },
+    {
+      "heading": "Check the vehicle before collecting it",
+      "body": "Review the completed work with the technician and verify that warning lights, leaks or symptoms have been addressed. Check that the vehicle is returned with the items you handed over and that the invoice matches the authorised work. Ask what follow-up inspection or running-in instructions apply to the specific repair.",
+      "points": [
+        "Test the repaired feature safely before leaving.",
+        "Check for new warning lights or obvious leaks.",
+        "Confirm replaced parts and labour on the invoice.",
+        "Record the next service or inspection recommendation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I approve a repair before getting an estimate?",
+      "a": "Ask for the diagnosis, parts, labour, taxes and warranty terms first. Approve only the work you understand and request permission before additional repairs."
+    },
+    {
+      "q": "What is the difference between genuine and aftermarket parts?",
+      "a": "Genuine parts are supplied under the vehicle brand's parts channel; aftermarket parts come from other manufacturers. Quality and warranty vary, so ask for the part identity and terms."
+    },
+    {
+      "q": "Can I keep the old parts after a repair?",
+      "a": "Ask the garage before work begins. Some replaced parts may be exchanged under a supplier programme or require safe disposal, but the shop should explain the arrangement."
+    },
+    {
+      "q": "When should I stop driving and call for assistance?",
+      "a": "If braking, steering, tyre, overheating, fuel leakage or another safety-critical problem is suspected, stop in a safe place and seek qualified help rather than continuing to drive."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Road Transport and Highways",
+      "url": "https://morth.nic.in/",
+      "note": "Official road transport information and regulations."
+    }
+  ]
+}
