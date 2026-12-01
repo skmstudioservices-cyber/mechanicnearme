@@ -65,5 +65,66 @@
       "url": "https://morth.nic.in/",
       "note": "Official road transport information and regulations."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "vehicle-mechanic-diagnosis-and-repair-approval-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "vehicle mechanic",
+      "title": "Finding a Vehicle Mechanic: Diagnosis, Repair Approval and Service Records",
+      "description": "A useful mechanic-selection guide covering symptom notes, diagnosis, repair estimates, parts, road testing and service records.",
+      "intro": "A mechanic listing can help you locate a workshop, but it does not verify skill, availability or warranty. Explain the symptoms, ask how the fault will be diagnosed and agree on the estimate and repair scope before work begins.",
+      "sections": [
+        {
+          "heading": "Explain symptoms and ask for a diagnosis",
+          "body": "Record when the problem occurs, dashboard warnings, noises and recent work. Ask the mechanic to explain the checks and findings in plain language. If the issue affects steering, brakes, tyres or another safety-critical system, avoid driving until a qualified person confirms the vehicle is safe.",
+          "points": [
+            "Describe symptoms and warning lights accurately.",
+            "Ask which tests support the diagnosis.",
+            "Do not continue driving if a safety-critical fault is suspected."
+          ]
+        },
+        {
+          "heading": "Agree the work, parts and cost",
+          "body": "Request an itemised estimate for labour, parts and other charges. Clarify whether the parts are original, approved alternatives or used components, and ask about warranty coverage. Give approval before work starts and request a revised estimate if additional repairs are proposed.",
+          "points": [
+            "Get the repair scope and estimate in writing.",
+            "Clarify parts quality and warranty terms.",
+            "Approve extra work only after reviewing the revised cost."
+          ]
+        },
+        {
+          "heading": "Review repairs and keep records",
+          "body": "When collecting the vehicle, review the invoice and ask what checks were completed. Test the vehicle only when the workshop says it is safe and follow any return-visit advice. Keep service records and receipts to support future maintenance, warranty claims and resale.",
+          "points": [
+            "Check the invoice against the authorised work.",
+            "Ask about unresolved symptoms and recommended follow-up.",
+            "Keep the invoice and parts or warranty information."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should a mechanic provide a repair estimate?",
+          "a": "For non-emergency work, request a written estimate and clear approval terms before repairs begin."
+        },
+        {
+          "q": "What if the workshop recommends more work after starting?",
+          "a": "Ask for the new diagnosis and revised estimate, then approve additional work before it continues."
+        },
+        {
+          "q": "Can I drive with a suspected brake or steering fault?",
+          "a": "Do not assume it is safe. Stop using the vehicle and seek qualified assistance or recovery advice."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Road Transport and Highways",
+          "url": "https://morth.nic.in/",
+          "note": "Official road transport information and regulations."
+        }
+      ]
+    }
   ]
 }
